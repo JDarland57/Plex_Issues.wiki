@@ -53,4 +53,4 @@ If your movie never starts, here are a few steps that you can follow to resolve 
 >* Plug the power back in, and test if the movie is working
 2. Check your internet connection
 >* You can do this, by visiting a speed testing website. I have provided two links for the two best testing sites below
->>1. <a href="speedtest.net" target=_blank"><b>Speedtest dot net</b></a>
+>>1. <a href="speedtest.net" target="_blank"><b>Speedtest dot net</b></a>
