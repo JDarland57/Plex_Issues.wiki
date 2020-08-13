@@ -5,9 +5,9 @@
 The first step is to figure out which of the known options you are having.
 
 1. The movie is playing, and then buffers, and does a continuous cycle of this
->* If this is the case <b>[Click Here](#streamBuffer)
+>* If this is the case <b>[Click Here](#streamBuffer)</b>
 2. The movie never begins to play, but shows a spinning circle
->* If this is the case Click Here
+>* If this is the case <b>[Click Here](#neverStarts)</b>
 3. If the movie does not play, but shows an error, GO HERE
 
 <b>If you do not see the listed issue you are having here, or on the error message page, please report it</b>
