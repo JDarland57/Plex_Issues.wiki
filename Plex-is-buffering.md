@@ -4,18 +4,18 @@
 
 The first step is to figure out which of the known options you are having.
 
->1. The movie is playing, and then buffers, and does a continuous cycle of this
->>* If this is the case Click Here
->2. The movie never begins to play, but shows a spinning circle
->>* If this is the case Click Here
->3. If the movie does not play, but shows an error, GO HERE
+1. The movie is playing, and then buffers, and does a continuous cycle of this
+>* If this is the case <b>[Click Here](#streamBuffer)
+2. The movie never begins to play, but shows a spinning circle
+>* If this is the case Click Here
+3. If the movie does not play, but shows an error, GO HERE
 
 <b>If you do not see the listed issue you are having here, or on the error message page, please report it</b>
 
 
 ----
 
-<h2>Stream Buffer</h2>
+<h2><a name="streamBuffer">Stream Buffer</a></h2>
 
 If you are having this issue, this could be caused by a few things.
 
