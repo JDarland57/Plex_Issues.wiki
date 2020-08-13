@@ -42,3 +42,15 @@ What Steps You Should Take
 >> This pauses all new movie additions, any request of a movie you have will be put on hold until 3am when a script restarts those services.
 
 ---- 
+
+<h2><a name="neverStarts">Your Movie Never Starts</a></h2>
+
+If your movie never starts, here are a few steps that you can follow to resolve the issue on your own
+
+1. Restart your current device
+> * Certain devices have a power cable for easy restarting (Roku, Apple TV, Chromecast)
+>* If you unplug the device from the power, leave it unplugged for no less than 20 seconds
+>* Plug the power back in, and test if the movie is working
+2. Check your internet connection
+>* You can do this, by visiting a speed testing website. I have provided two links for the two best testing sites below
+>>1. <a href="speedtest.net"><b>Speedtest dot net</b></a>
