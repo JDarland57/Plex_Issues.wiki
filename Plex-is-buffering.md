@@ -1,0 +1,44 @@
+<h1>Plex is buffering</h1>
+
+<h2>First Step</h2>
+
+The first step is to figure out which of the known options you are having.
+
+>1. The movie is playing, and then buffers, and does a continuous cycle of this
+>>* If this is the case Click Here
+>2. The movie never begins to play, but shows a spinning circle
+>>* If this is the case Click Here
+>3. If the movie does not play, but shows an error, GO HERE
+
+<b>If you do not see the listed issue you are having here, or on the error message page, please report it</b>
+
+
+----
+
+<h2>Stream Buffer</h2>
+
+If you are having this issue, this could be caused by a few things.
+
+>* Poor Internet Connection
+>* Too many resources being used on the Server
+>* You are Transcoding your video or audio
+>* Your device could use a restart
+
+What Steps You Should Take
+
+>1. Restart the device that you are using
+>> This can sometimes refresh the internet connection, and create a stronger signal
+>> <b>If this does not work, move onto the next step</b>
+
+>2. Restart your router
+>> Sometimes there can be a bottleneck, and a simple restart will cure this issue
+>> <b>If this does not work, move onto the next step</b>
+
+>3. At this time, we do not have a tool to show you if you are transcoding
+>> Please reach out to the administrator, and he can verify if you are
+>> This issue would not be something that you can correct, as you will be using too much bandwidth
+
+>4. If all the above options do not resolve your issue, the network administrator will have to clean out the resources on the Server
+>> This pauses all new movie additions, any request of a movie you have will be put on hold until 3am when a script restarts those services.
+
+---- 
