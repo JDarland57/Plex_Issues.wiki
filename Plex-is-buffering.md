@@ -55,3 +55,8 @@ If your movie never starts, here are a few steps that you can follow to resolve 
 >* You can do this, by visiting a speed testing website. I have provided two links for the two best testing sites below
 >>1. <a href="https://www.speedtest.net/" target="_blank"><b>Speedtest dot net</b></a>
 >>2. <a href="https://speedof.me/" target="_blank"><b>Speedof dot me</b></a>
+3. If your internet speed is below 30MBps you may be experiencing slow internet speeds. 
+>* You can try restarting your router to help speed up your internet connection
+>* We also suggest changing your routers DNS Resolvers to something a little faster than your ISP's default. Below are 2 of the best options
+>>1. <a href="https://developers.cloudflare.com/1.1.1.1/setting-up-1.1.1.1"> Cloudflare DNS (Widely considered the fastest DNS Server)</a>
+>>2. <a href="https://www.quad9.net/">Quad 9 (Provides a video tutorial on how to set this up)</a>
